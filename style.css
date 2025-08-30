@@ -1,0 +1,325 @@
+/* Video background */
+.hero {
+  position: relative;
+  height: 100vh;  
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start; 
+  align-items: center;
+  overflow: hidden;
+}
+
+.video-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+}
+
+/* Top Navbar */
+.navbar-top {
+  background: rgba(0, 0, 0, 0.6);
+  font-size: 14px;
+  color: #fff;
+  border-top: 1px dotted #fff;
+  border-bottom: 1px dotted #fff;
+  width: 100%;
+  position: relative;
+  z-index: 2;
+}
+.navbar-top a {
+  color: #fff;
+  margin-right: 15px;
+  text-decoration: none;
+}
+
+/* Main Navbar */
+.navbar {
+  background: rgba(0, 0, 0, 0.6);
+  position: relative;
+  z-index: 2;
+  width: 100%;
+}
+.navbar-nav .nav-link {
+  color: #fff;
+  font-size: 18px;
+  font-weight: 500;
+  text-transform: uppercase;
+  margin: 0 10px;
+  border-top: 1px dotted #fff;
+  border-bottom: 1px dotted #fff;
+}
+.navbar-nav .nav-link:hover {
+  color: #dc3545;
+}
+.navbar-toggler {
+  border-color: #fff;
+}
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='white' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+
+/* Hero Text */
+.hero-text {
+  margin-top: 100px; 
+  text-align: center;
+  z-index: 2;
+  position: relative;
+}
+.p-sec {
+  font-size: 35px;
+  font-weight: bold;
+  text-transform: uppercase;
+  max-width: 700px;
+  margin: auto;
+  line-height: 1.4;
+}
+
+      /* About Section */
+      .about-1 {
+        background: #000;
+        position: relative;
+        z-index: 2;
+        padding: 60px 0;
+      }
+      .about-1 h2 {
+        color: #fff;
+      }
+      .about-1 p {
+        color: #fff;
+      }
+      .about-img img {
+        max-width: 100%;
+        border-radius: 10px;
+      }
+/* Special Section with Background */
+/* Background image wali styling */
+.special-section {
+  background: url("Pink\ Picture.jpeg") no-repeat center center/cover;
+  padding: 50px 0;
+}
+
+/* Heading ke neeche center line */
+.special-section h2 {
+  position: relative;
+  display: inline-block;
+  margin-bottom: 20px;
+}
+
+.special-section h2::after {
+  content: "";
+  display: block;
+  width: 80px;        
+  height: 3px;        
+  background: darkgoldenrod; 
+  margin: 8px auto 0; 
+  border-radius: 5px;
+}
+
+/* Grey background hataana */
+.special-subtext {
+  display: block;
+  margin-bottom: 30px;
+  color: #f1f1f1;  
+  background: none !important; 
+}
+
+
+/* Cards inside carousel */
+.card {
+  border-radius: 10px;
+  overflow: hidden;
+}
+.card img {
+  height: 200px;
+  object-fit: cover;
+}
+.btn-style{
+  background-color: darkgoldenrod;
+}
+
+.special-sec {
+  background: url("Sitting\ Area.jpg") no-repeat center center/cover;
+  padding: 50px 0;
+}
+
+.special-sec h2 {
+  margin-bottom: 30px;
+  position: relative;
+}
+.special-sec h2::after {
+  content: "";
+  display: block;
+  width: 100px;
+  height: 3px;
+  background: darkgoldenrod;
+  margin: 10px auto;
+  border-radius: 5px;
+}
+
+.special-sec img {
+  height: 250px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+}
+
+
+/* Gallery */
+
+.gallery-sec {
+  padding: 50px 0;
+}
+
+.gallery-sec h2 {
+  margin-bottom: 30px;
+  position: relative;
+}
+.gallery-sec h2::after {
+  content: "";
+  display: block;
+  width: 100px;
+  height: 3px;
+  background: darkgoldenrod;
+  margin: 10px auto;
+  border-radius: 5px;
+}
+
+.gallery-sec img {
+  height: 250px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+}/* Gallery Section */
+.gallery {
+  background: #111;
+  padding: 50px 0;
+}
+
+.gallery h2 {
+  margin-bottom: 30px;
+  position: relative;
+}
+.gallery h2::after {
+  content: "";
+  display: block;
+  width: 100px;
+  height: 3px;
+  background: darkgoldenrod;
+  margin: 10px auto;
+  border-radius: 5px;
+}
+
+.gallery img {
+  height: 250px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+  border: 3px solid #292929; 
+}
+
+/* Sirf Eva zu Beck carousel ke liye */
+#carouselExampleSlidesOnly .custom-caption {
+  bottom: 30%; 
+}
+
+#carouselExampleSlidesOnly .review-logo {
+  height: 60px;  
+  margin-bottom: 10px;
+}
+
+#carouselExampleSlidesOnly .image2 {
+  height: 350px;
+}
+
+
+/* Our Location */
+
+
+.location-img {
+    width: 100%;
+    height: 220px; 
+    object-fit: cover;
+    border-radius: 10px;
+  }
+
+.location h2::after {
+  content: "";
+  display: block;
+  width: 100px;
+  height: 3px;
+  background: darkgoldenrod;
+  margin: 10px auto;
+  border-radius: 5px;
+}
+
+  .location-title {
+  margin-top: 10px;
+  color: darkgoldenrod;
+  font-weight: bold;
+}
+
+.location-title i {
+  margin-right: 6px;
+  color: red; 
+}
+
+/* Main Footer Area */
+.footer {
+  background: url("dark\ View.jpg") no-repeat center center/cover; 
+  color: white;
+  padding: 50px 0;
+}
+
+.footer h5 {
+  margin-bottom: 20px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.footer h6 {
+  margin: 5px 0;
+  font-weight: normal;
+}
+
+.footer p {
+  margin: 5px 0;
+  color: #ddd;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* Links */
+.footer a {
+  color: #ddd;
+  text-decoration: none;
+}
+
+.footer a:hover {
+  color: #fff;
+}
+
+/* Social Icons */
+.social-icons a {
+  margin: 0 10px;
+  font-size: 20px;
+  color: white;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  color: #f39c12; 
+}
+
+/* Footer Bottom */
+.footer-bottom {
+  background: black;
+  color: white;
+  text-align: center;
+  padding: 10px 0;
+  font-size: 14px;
+  margin-top: 20px;
+}
